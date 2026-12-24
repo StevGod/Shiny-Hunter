@@ -1,4 +1,6 @@
 import os
+import time
+import cv2
 from config import COUNTER_FILE
 
 def load_counter():
