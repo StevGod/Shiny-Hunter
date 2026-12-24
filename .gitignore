@@ -1,0 +1,7 @@
+__pycache__/
+encounters/
+nxbt_env/
+*.pyc
+
+!encounters/.gitkeep
+encounter_counter.txt
